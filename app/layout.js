@@ -1,0 +1,1 @@
+import './style.css'; export const metadata={title:'MOLD | Plastik Enjeksiyon'}; export default function Layout({children}){return <html lang="tr"><body>{children}</body></html>}
